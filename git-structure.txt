@@ -1,0 +1,19 @@
+lawyer-recommender-system/
+│
+├── README.md
+├── requirements.txt
+│
+├── data_preprocessing/
+│   └── user.py
+│
+├── vectorization/
+│   └── tfidf.py
+│
+│
+├── model_based/
+│   ├── regression_corr.py
+│   ├── regression_rfe.py
+│   └── regression_sfs.py
+│
+└──similarity_based/
+  └── similarity_calculation.py
